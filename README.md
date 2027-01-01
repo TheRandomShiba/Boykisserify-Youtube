@@ -52,6 +52,7 @@ My friends :3
 TheMisterEpic and Tranium's videos + Femtanyl and Stomach Book for listening to while coding~
 
 Kyojuro Rengoku for inspiring the greatness within me to come to light.
+
 Archcloudy for helping format the README along with Kyojuro.
 
 disclaimer - AI was used to help me learn how to make an extension and to debug.  in this project it is planned for almost **_no_** code to be AI generated. 
