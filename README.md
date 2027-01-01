@@ -1,16 +1,15 @@
-please note development on this extension hasn't begun yet but will begin EXTREMELY soon!!!
 # Boykisserify-Youtube
 A browser extension that makes funny gay furry boykisser appear on YouTube thumbnails :3
 ---
 Boykisserify aims to introduce boykisser to every thumbnail!
-basically I randomly came across a short of SCHLATT reacting to a reveal of the YouTube Jambofy extension which added Jambofy to every thumbnail, and I got inspired and wanted to make it boykisser.
+basically I randomly came across a short of SCHLATT reacting to a reveal of the YouTube Jambofy extension which added Jambo to every thumbnail, and I got inspired and wanted to make it boykisser.
 this is also just for me to learn how to make an extension :p 
 ---
 checklist
 - make the actual extension
-- work out how to modify yt thumbnails
-- work out how to put an image on the thumbnail using CSS
-- make sure it works, and also make sure it does it for thumbnails generated after initial page load
+Done - work out how to modify yt thumbnails
+Done - work out how to put an image on the thumbnail using CSS
+Done - make sure it works, and also make sure it does it for thumbnails generated after initial page load
 - make the popup for the extension
 - make sure everything works and there are no bugs
 - publish to Firefox add-ons store (primary audience because of the Linux foss tech nerd femboys out there :3)
